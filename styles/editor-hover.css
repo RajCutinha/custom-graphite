@@ -1,0 +1,16 @@
+/* Optional VS Code workbench CSS for the hover shown over source code. */
+.monaco-editor .monaco-resizable-hover,
+.monaco-editor .monaco-resizable-hover > .monaco-hover {
+  --vscode-cornerRadius-large: 0px;
+  --vscode-shadow-lg: none;
+  /* Modern UI makes this token transparent on the hover itself. */
+  --vscode-editorHoverWidget-background: inherit !important;
+  background-color: var(--vscode-editorHoverWidget-background) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.monaco-editor .monaco-resizable-hover::before,
+.monaco-editor .monaco-resizable-hover > .monaco-hover::before {
+  content: none !important;
+}
