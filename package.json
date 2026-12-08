@@ -1,0 +1,19 @@
+{
+  "name": "custom-graphite",
+  "displayName": "Custom Graphite",
+  "description": "The dark Custom theme for VS Code.",
+  "version": "0.3.1",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": { "vscode": "^1.146.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Custom Graphite",
+        "uiTheme": "vs-dark",
+        "path": "./themes/custom-graphite-color-theme.json"
+      }
+    ]
+  }
+}
