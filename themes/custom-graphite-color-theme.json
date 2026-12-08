@@ -23,8 +23,8 @@
     "textCodeBlock.background": "#131518",
     "textSeparator.foreground": "#ffffff18",
 
-    "window.activeBorder": "#ffffff18",
-    "window.inactiveBorder": "#ffffff18",
+    "window.activeBorder": "#101114",
+    "window.inactiveBorder": "#101114",
 
     "titleBar.activeBackground": "#101114",
     "titleBar.activeForeground": "#98999b",
